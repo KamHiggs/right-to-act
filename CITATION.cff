@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this experiment if you use its code or schedule set."
+title: "The right to act — a two-worker authorization replay"
+type: software
+authors:
+  - given-names: Kamden
+    family-names: Higgs
+    affiliation: Higgs AI
+version: "0.1.0"

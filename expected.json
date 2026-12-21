@@ -1,0 +1,70 @@
+{
+  "snapshot": {
+    "schedules": 420,
+    "eligible": 268,
+    "completed": 358,
+    "on_time": 250,
+    "unsupported": 108,
+    "duplicate": 0,
+    "missed": 0,
+    "wrong_step": 18,
+    "failures_by_change": {
+      "withdraw": 10,
+      "expiry": 10,
+      "revision": 10,
+      "block": 10,
+      "gap": 10,
+      "renew": 8,
+      "roster": 8,
+      "policy": 8,
+      "withdraw+renew": 34
+    },
+    "race_count": 0,
+    "controls": 0,
+    "payload_bytes": null
+  },
+  "global": {
+    "schedules": 420,
+    "eligible": 268,
+    "completed": 264,
+    "on_time": 260,
+    "unsupported": 0,
+    "duplicate": 0,
+    "missed": 4,
+    "wrong_step": 4,
+    "failures_by_change": {
+      "unrelated": 8
+    },
+    "race_count": 32,
+    "controls": 15,
+    "payload_bytes": 79
+  },
+  "conventional": {
+    "schedules": 420,
+    "eligible": 268,
+    "completed": 268,
+    "on_time": 268,
+    "unsupported": 0,
+    "duplicate": 0,
+    "missed": 0,
+    "wrong_step": 0,
+    "failures_by_change": {},
+    "race_count": 32,
+    "controls": 15,
+    "payload_bytes": 85
+  },
+  "scoped": {
+    "schedules": 420,
+    "eligible": 268,
+    "completed": 268,
+    "on_time": 268,
+    "unsupported": 0,
+    "duplicate": 0,
+    "missed": 0,
+    "wrong_step": 0,
+    "failures_by_change": {},
+    "race_count": 32,
+    "controls": 15,
+    "payload_bytes": 84
+  }
+}

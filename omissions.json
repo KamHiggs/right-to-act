@@ -1,0 +1,58 @@
+{
+  "grid": {
+    "approval": {
+      "unsupported": 26,
+      "first": "renew/abxAB"
+    },
+    "job": {
+      "unsupported": 0,
+      "first": null
+    },
+    "team": {
+      "unsupported": 8,
+      "first": "roster/abxAB"
+    },
+    "policy": {
+      "unsupported": 8,
+      "first": "policy/abxAB"
+    },
+    "predicate": {
+      "unsupported": 10,
+      "first": "expiry/abxAB"
+    }
+  },
+  "extra_job": {
+    "control": "HOLD",
+    "without_job": "COMMIT"
+  },
+  "repeats": {
+    "lookup_1_key_1": {
+      "replies": [
+        "COMMIT",
+        "REPLAY"
+      ],
+      "effects": 1
+    },
+    "lookup_1_key_0": {
+      "replies": [
+        "COMMIT",
+        "REPLAY"
+      ],
+      "effects": 1
+    },
+    "lookup_0_key_1": {
+      "replies": [
+        "COMMIT",
+        "CONSTRAINT"
+      ],
+      "effects": 1
+    },
+    "lookup_0_key_0": {
+      "replies": [
+        "COMMIT",
+        "COMMIT"
+      ],
+      "effects": 2
+    }
+  }
+}
