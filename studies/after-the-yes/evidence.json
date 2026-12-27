@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "attempts": 719,
+    "empty": 1,
+    "matching_successes": 649,
+    "rejected_changes": 1947
+  },
+  "three_item_positive_control": [
+    0,
+    2,
+    0
+  ],
+  "witness": {
+    "different_orders": true,
+    "key": [
+      2,
+      12,
+      3
+    ],
+    "matching_success": false,
+    "one_batch": true,
+    "other_order_items": 0,
+    "requested_result": "payment method error",
+    "transfer_observed": false
+  }
+}

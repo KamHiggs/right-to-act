@@ -1,0 +1,65 @@
+{
+  "archive_db": 1387,
+  "by_file": {
+    "0": {
+      "baseline": 359,
+      "both": 350,
+      "nonempty": 359,
+      "pending": 350
+    },
+    "1": {
+      "baseline": 338,
+      "both": 326,
+      "nonempty": 338,
+      "pending": 326
+    },
+    "2": {
+      "baseline": 301,
+      "both": 298,
+      "nonempty": 302,
+      "pending": 297
+    },
+    "3": {
+      "baseline": 326,
+      "both": 322,
+      "nonempty": 326,
+      "pending": 322
+    }
+  },
+  "files": [
+    "data/tau2/results/final/claude-3-7-sonnet-20250219_retail_default_gpt-4.1-2025-04-14_4trials.json",
+    "data/tau2/results/final/gpt-4.1-2025-04-14_retail_default_gpt-4.1-2025-04-14_4trials.json",
+    "data/tau2/results/final/gpt-4.1-mini-2025-04-14_retail_base_gpt-4.1-2025-04-14_4trials.json",
+    "data/tau2/results/final/o4-mini-2025-04-16_retail_default_gpt-4.1-2025-04-14_4trials.json"
+  ],
+  "interactions": 0,
+  "n": 1824,
+  "overlaps": 0,
+  "pin": "9daa383b5fe51615248e320759c86a9e100ba5fa",
+  "totals": {
+    "baseline": 1324,
+    "both": 1296,
+    "nonempty": 1325,
+    "pending": 1295
+  },
+  "transitions": {
+    "both": {
+      "00": 499,
+      "01": 1,
+      "10": 29,
+      "11": 1295
+    },
+    "nonempty": {
+      "00": 499,
+      "01": 1,
+      "10": 0,
+      "11": 1324
+    },
+    "pending": {
+      "00": 500,
+      "01": 0,
+      "10": 29,
+      "11": 1295
+    }
+  }
+}

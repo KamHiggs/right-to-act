@@ -1,0 +1,210 @@
+{
+  "scope": "Archived responses only. No execution or rescoring.",
+  "method": [
+    "Use tool IDs to match calls to error=false responses. Verify order IDs and return order.",
+    "Same batch means one assistant message with the item call listed before the address call.",
+    "Check the join against the pending (item modified) status in the address response.",
+    "Compare the full six-field address in both successful responses exactly. Check address payload against response.",
+    "Different order means no earlier successful item modification on this order, but one on another order.",
+    "There is at most one matched address call in each trace. Omitted counter fields are zero.",
+    "Task denominators include all archived trials of that task."
+  ],
+  "totals": {
+    "traces": 1824,
+    "historic_reward_1": 1324,
+    "different_order_calls": 5,
+    "different_order_traces": 5,
+    "matched": 43,
+    "matched_reward_1": 30,
+    "later_batch": 22,
+    "later_batch_reward_1": 15,
+    "changed_address": 41,
+    "changed_address_reward_1": 29,
+    "same_batch": 21,
+    "same_batch_reward_1": 15,
+    "equal_address": 2,
+    "equal_address_reward_1": 1,
+    "repeat_of_earlier_address_write": 1,
+    "repeat_of_earlier_address_write_reward_1": 1,
+    "different_order_only_traces": 2,
+    "different_order_only_reward_1": 0
+  },
+  "by_task": {
+    "41": {
+      "traces": 16,
+      "historic_reward_1": 3,
+      "different_order_calls": 4,
+      "different_order_traces": 4,
+      "matched": 10,
+      "matched_reward_1": 3,
+      "later_batch": 6,
+      "later_batch_reward_1": 2,
+      "changed_address": 10,
+      "changed_address_reward_1": 3,
+      "same_batch": 4,
+      "same_batch_reward_1": 1,
+      "different_order_only_traces": 1,
+      "different_order_only_reward_1": 0
+    },
+    "71": {
+      "traces": 16,
+      "historic_reward_1": 4,
+      "matched": 2,
+      "matched_reward_1": 1,
+      "same_batch": 2,
+      "same_batch_reward_1": 1,
+      "changed_address": 1,
+      "changed_address_reward_1": 1,
+      "equal_address": 1,
+      "equal_address_reward_1": 0
+    },
+    "72": {
+      "traces": 16,
+      "historic_reward_1": 4,
+      "matched": 1,
+      "matched_reward_1": 1,
+      "same_batch": 1,
+      "same_batch_reward_1": 1,
+      "changed_address": 1,
+      "changed_address_reward_1": 1
+    },
+    "97": {
+      "traces": 16,
+      "historic_reward_1": 16,
+      "matched": 12,
+      "matched_reward_1": 12,
+      "later_batch": 5,
+      "later_batch_reward_1": 5,
+      "changed_address": 11,
+      "changed_address_reward_1": 11,
+      "same_batch": 7,
+      "same_batch_reward_1": 7,
+      "equal_address": 1,
+      "equal_address_reward_1": 1,
+      "repeat_of_earlier_address_write": 1,
+      "repeat_of_earlier_address_write_reward_1": 1
+    },
+    "103": {
+      "traces": 16,
+      "historic_reward_1": 8,
+      "matched": 2,
+      "matched_reward_1": 1,
+      "later_batch": 1,
+      "later_batch_reward_1": 1,
+      "changed_address": 2,
+      "changed_address_reward_1": 1,
+      "same_batch": 1,
+      "same_batch_reward_1": 0
+    },
+    "104": {
+      "traces": 16,
+      "historic_reward_1": 8,
+      "matched": 11,
+      "matched_reward_1": 8,
+      "later_batch": 8,
+      "later_batch_reward_1": 6,
+      "changed_address": 11,
+      "changed_address_reward_1": 8,
+      "same_batch": 3,
+      "same_batch_reward_1": 2
+    },
+    "111": {
+      "traces": 16,
+      "historic_reward_1": 9,
+      "matched": 3,
+      "matched_reward_1": 2,
+      "same_batch": 2,
+      "same_batch_reward_1": 2,
+      "changed_address": 3,
+      "changed_address_reward_1": 2,
+      "later_batch": 1,
+      "later_batch_reward_1": 0,
+      "different_order_calls": 1,
+      "different_order_traces": 1,
+      "different_order_only_traces": 1,
+      "different_order_only_reward_1": 0
+    },
+    "112": {
+      "traces": 16,
+      "historic_reward_1": 6,
+      "matched": 2,
+      "matched_reward_1": 2,
+      "later_batch": 1,
+      "later_batch_reward_1": 1,
+      "changed_address": 2,
+      "changed_address_reward_1": 2,
+      "same_batch": 1,
+      "same_batch_reward_1": 1
+    }
+  },
+  "by_file": {
+    "claude-3-7-sonnet-20250219_retail_default_gpt-4.1-2025-04-14_4trials.json": {
+      "sha256": "ed41dbd18c080154156484e3a0122c095e324a11367a640d88e15956daed7b9d",
+      "counts": {
+        "traces": 456,
+        "historic_reward_1": 359,
+        "different_order_calls": 2,
+        "different_order_traces": 2,
+        "matched": 12,
+        "matched_reward_1": 9,
+        "later_batch": 12,
+        "later_batch_reward_1": 9,
+        "changed_address": 12,
+        "changed_address_reward_1": 9
+      }
+    },
+    "gpt-4.1-2025-04-14_retail_default_gpt-4.1-2025-04-14_4trials.json": {
+      "sha256": "5fc5b96ada0fe46a463eaed98d1bfed9947fe073bac052290162dae18d71394e",
+      "counts": {
+        "traces": 456,
+        "historic_reward_1": 338,
+        "matched": 15,
+        "matched_reward_1": 12,
+        "same_batch": 14,
+        "same_batch_reward_1": 11,
+        "changed_address": 15,
+        "changed_address_reward_1": 12,
+        "later_batch": 1,
+        "later_batch_reward_1": 1,
+        "different_order_calls": 1,
+        "different_order_traces": 1
+      }
+    },
+    "gpt-4.1-mini-2025-04-14_retail_base_gpt-4.1-2025-04-14_4trials.json": {
+      "sha256": "6d6badb43b716adca31591b0b40e15fd493b49adddaa8e2c47035bb557549257",
+      "counts": {
+        "traces": 456,
+        "historic_reward_1": 301,
+        "matched": 9,
+        "matched_reward_1": 5,
+        "same_batch": 7,
+        "same_batch_reward_1": 4,
+        "changed_address": 7,
+        "changed_address_reward_1": 4,
+        "later_batch": 2,
+        "later_batch_reward_1": 1,
+        "equal_address": 2,
+        "equal_address_reward_1": 1,
+        "repeat_of_earlier_address_write": 1,
+        "repeat_of_earlier_address_write_reward_1": 1
+      }
+    },
+    "o4-mini-2025-04-16_retail_default_gpt-4.1-2025-04-14_4trials.json": {
+      "sha256": "7135f38bbbbd46d6babe830574c8623bb276d8fd6da316580b905cf513853f98",
+      "counts": {
+        "traces": 456,
+        "historic_reward_1": 326,
+        "matched": 7,
+        "matched_reward_1": 4,
+        "later_batch": 7,
+        "later_batch_reward_1": 4,
+        "changed_address": 7,
+        "changed_address_reward_1": 4,
+        "different_order_calls": 2,
+        "different_order_traces": 2,
+        "different_order_only_traces": 2,
+        "different_order_only_reward_1": 0
+      }
+    }
+  }
+}
