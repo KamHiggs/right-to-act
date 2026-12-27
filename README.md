@@ -4,13 +4,27 @@
 
 A small, runnable experiment by [Kamden Higgs](https://github.com/KamHiggs) at [Higgs AI](https://www.higgsaillc.com/).
 
-![Two agents read version 09. The lead withdraws it, then issues version 11 with identical wording.](preview.png)
+![Version 09 approved, 10 withdrawn, 11 approved. The old receipt is refused.](proof/plate.svg)
+
+**The simpler check tied.** In 420 simulated schedules, checking one correctly maintained job version worked as well as checking four separate versions. The cached answer allowed 108 unsupported writes.
+
+[Check the Lean 4 result](proof/README.md) · [Try the offline lab](lab.html) · [Original two-worker illustration](preview.png)
+
+The proof explains why one ordered commit position can work and how a maximum of independent local counters can miss a change. The separate comparison checks the SQLite fixture at 454 read points for each of two methods. The model assumes consistent snapshots and a fixed set of relevant inputs.
 
 Ivy and Ren both read “Release approved.” Before either acts, their lead takes it back. A minute later, the same lead approves the same job again. Our rule requires a fresh read of that new permission.
 
 Both agents still hold a copy of the original. If the software remembers only “yes,” it can release the job using permission that no longer exists.
 
 **Keep two identifiers separate.** Change the approval version whenever the relevant permission changes. Keep the operation identifier stable when an agent retries the same work. Check permission and record the effect together.
+
+[Run all local checks](check-research.sh) with `sh check-research.sh` from the current source tree using Lean 4.24.0 and Python 3.11+ with SQLite. The companion uses the standard libraries. Earlier tagged downloads retain their original contents.
+
+## The price changed back. Did approval come back too?
+
+Two $4,800 orders show the same approval minute. One receipt is a delayed copy. The other covers the restored revision. [Try the two histories](proof/RESTORED.md) and see the exact point where a reused label accepts an old receipt. Under a guaranteed delay of at most *d* revisions, an exact check with a full current revision needs *d* + 1 distinct receipt labels. One extra step defeats the construction.
+
+On 963 fictional price histories with a designated receipt, a plain SQL check matched direct replay. A price-only rule accepted 216 stale receipts. These counts describe a deliberately constructed set of cases.
 
 ## Try it offline
 
@@ -58,3 +72,7 @@ This continues the handoff question explored in [Higgs State](https://github.com
 ### Can the experiment detect a missing check?
 
 Run `python3 -BS ablate.py`. On a disposable local simulation, taking away the approval-version check allowed 26 unsupported releases. Taking away the job-version check initially changed nothing. A separate example with a same-value replacement showed why the original schedules missed it. [See the extra tests, including what happens without the unique key](CHALLENGE.md).
+
+## Citing this work
+
+[CITATION.cff](CITATION.cff) describes the earlier 0.1.0 experiment. To cite these companions, include Kamden Higgs, Higgs AI, the note title and the exact commit reported by `git rev-parse HEAD` in a clean checkout.

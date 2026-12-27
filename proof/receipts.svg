@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 444" width="720" height="444" role="img" aria-labelledby="name desc">
+<title id="name">A duplicate and a fresh receipt</title><desc id="desc">Fictional order. The amount returns to $4,800. A is Stale. B is Eligible.</desc>
+<rect x="1" y="1" width="718" height="442" rx="23" fill="#1b120d" stroke="#8f6437" stroke-width="2"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#ffeccc">
+<text x="360" y="45" font-size="18" letter-spacing="2" fill="#f6c777">ONE ORDER   /   THREE PRICE REVISIONS</text>
+<path d="M122 153L360 93 598 153" fill="none" stroke="#dbac65" stroke-width="3"/>
+<circle cx="122" cy="153" r="8" fill="#ffcd82" stroke="#1b120d" stroke-width="3"/><text x="122" y="135" font-family="Georgia,serif" font-size="31">$4,800</text><text x="122" y="187" font-size="18" fill="#f4d6a6">01</text>
+<circle cx="360" cy="93" r="8" fill="#ffcd82" stroke="#1b120d" stroke-width="3"/><text x="360" y="75" font-family="Georgia,serif" font-size="31">$5,600</text><text x="360" y="127" font-size="18" fill="#f4d6a6">02</text>
+<circle cx="598" cy="153" r="8" fill="#ffcd82" stroke="#1b120d" stroke-width="3"/><text x="598" y="135" font-family="Georgia,serif" font-size="31">$4,800</text><text x="598" y="187" font-size="18" fill="#f4d6a6">03</text>
+<rect x="37" y="217" width="306" height="202" rx="13" fill="#281c12" stroke="#6c4c2e"/>
+<text x="190" y="252" font-size="18" fill="#d8be9c" letter-spacing="2">RECEIPT A</text>
+<text x="190" y="292" font-size="28" font-weight="bold">$4,800 · 10:00</text>
+<path d="M75 315h230" stroke="#7c5936" stroke-dasharray="3 5"/>
+<text x="190" y="350" font-size="23">Revision  01</text>
+<text x="190" y="393" font-family="Georgia,serif" font-size="33" fill="#ffb199">Stale</text>
+<rect x="377" y="217" width="306" height="202" rx="13" fill="#281c12" stroke="#6c4c2e"/>
+<text x="530" y="252" font-size="18" fill="#d8be9c" letter-spacing="2">RECEIPT B</text>
+<text x="530" y="292" font-size="28" font-weight="bold">$4,800 · 10:00</text>
+<path d="M415 315h230" stroke="#7c5936" stroke-dasharray="3 5"/>
+<text x="530" y="350" font-size="23">Revision  03</text>
+<text x="530" y="393" font-family="Georgia,serif" font-size="33" fill="#95dfc7">Eligible</text></g></svg>
